@@ -237,19 +237,33 @@ export function SocialActivity({ theme }: { theme: string }) {
       {embeddedPosts.length > 0 && (
         <div className="mt-12">
           <p className="mb-6 text-xs font-semibold uppercase tracking-[0.25em] text-primary">
-            Featured LinkedIn Posts
+            Recent LinkedIn Posts
           </p>
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div
+            className={`grid gap-6 ${
+              embeddedPosts.length <= 2 ? "md:grid-cols-2" : "md:grid-cols-2 lg:grid-cols-3"
+            }`}
+          >
             {embeddedPosts.map((post, i) => (
               <Reveal key={post.embedUrl} delay={i * 0.08}>
                 <motion.div
                   whileHover={{ y: -4 }}
-                  className="overflow-hidden rounded-3xl border border-border bg-card p-4"
+                  className="overflow-hidden rounded-3xl border border-border bg-card p-5"
                 >
-                  <p className="mb-3 px-2 font-display text-sm font-semibold">{post.title}</p>
+                  <div className="mb-3 flex items-center justify-between gap-3 px-1">
+                    <p className="font-display text-sm font-semibold">{post.title}</p>
+                    <a
+                      href={post.urlOrUrn}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="shrink-0 text-xs font-medium text-primary hover:underline"
+                    >
+                      Open ↗
+                    </a>
+                  </div>
                   <iframe
                     src={post.embedUrl}
-                    height="480"
+                    height="520"
                     width="100%"
                     frameBorder="0"
                     allowFullScreen
