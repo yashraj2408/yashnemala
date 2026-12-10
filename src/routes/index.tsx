@@ -16,16 +16,19 @@ import resumeUrl from "@/assets/Nemala_Yash_Raj_Resume.pdf?url";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Nemala Yash Raj — Backend & AI Engineer | Agentforce & LLM Systems" },
+      { title: "Nemala Yash Raj — Software Developer | Salesforce, Agentforce & AI" },
       {
         name: "description",
         content:
-          "Portfolio of Nemala Yash Raj — Backend and AI engineer building Python REST APIs, LLM-powered applications, RAG pipelines, and multi-agent workflows.",
+          "Portfolio of Nemala Yash Raj — Computer Science graduate (2026) delivering client Salesforce applications (Apex, LWC), Agentforce AI workflows, Python REST APIs, RAG pipelines, and AWS projects.",
       },
-      { property: "og:title", content: "Nemala Yash Raj — Backend & AI Engineer" },
+      {
+        property: "og:title",
+        content: "Nemala Yash Raj — Software Developer (Salesforce / Agentforce & AI)",
+      },
       {
         property: "og:description",
-        content: "Backend & AI Engineer • Python REST APIs • Multi-Agent Workflows • LangChain & LangGraph",
+        content: "Salesforce & Agentforce • Apex & LWC • Python REST APIs • Agentic RAG & AWS",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://yashnemala.lovable.app/" },
@@ -39,25 +42,31 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Person",
           name: "Nemala Yash Raj",
-          jobTitle: "Backend & AI Engineer",
+          jobTitle: "Software Development Intern (Salesforce / Agentforce)",
           url: "https://yashnemala.lovable.app/",
           worksFor: { "@type": "Organization", name: "Appstrail Technologies" },
           alumniOf: { "@type": "CollegeOrUniversity", name: "KL University" },
           email: "mailto:yashrajnemala@gmail.com",
           knowsAbout: [
-            "Python",
-            "REST APIs",
-            "Artificial Intelligence",
-            "RAG Pipelines",
-            "AI Agents",
-            "LangChain",
-            "LangGraph",
-            "Multi-Agent Orchestration",
+            "Salesforce",
+            "Apex",
+            "Lightning Web Components",
             "Agentforce",
+            "Einstein Bots",
+            "Prompt Templates",
+            "Python",
+            "Java",
+            "REST APIs",
+            "RAG",
+            "React",
+            "Node.js",
+            "Flask",
+            "Django",
+            "Spring Boot",
             "PostgreSQL",
+            "MongoDB",
             "Docker",
             "AWS",
-            "Apex",
           ],
           sameAs: [
             "https://www.linkedin.com/in/yash-nemala-8bbb2028a/",
@@ -182,9 +191,9 @@ function Hero({ theme, toggle }: { theme: string; toggle: () => void }) {
       {/* top meta */}
       <Reveal>
         <div className="absolute inset-x-0 top-28 mx-auto flex max-w-[1600px] flex-wrap items-center justify-center gap-x-6 gap-y-2 px-6 text-center text-xs font-semibold uppercase tracking-[0.3em] text-muted-foreground sm:px-10">
-          <span>Backend &amp; AI Engineer</span>
+          <span>Salesforce &amp; Agentforce</span>
           <span className="hidden h-1 w-1 rounded-full bg-primary sm:inline-block" />
-          <span>LLM &amp; Multi-Agent Systems</span>
+          <span>Backend &amp; AI Systems</span>
         </div>
       </Reveal>
 
@@ -208,14 +217,14 @@ function Hero({ theme, toggle }: { theme: string; toggle: () => void }) {
           >
             <span aria-hidden="true">Yash&nbsp;Raj</span>
             <span className="sr-only">
-              Nemala Yash Raj — Backend &amp; AI Engineer
+              Nemala Yash Raj — Software Developer (Salesforce / Agentforce &amp; AI)
             </span>
           </h1>
         </Reveal>
 
         <Reveal delay={0.15}>
           <p className="relative z-10 mt-1 text-center font-serif-display text-3xl font-semibold tracking-tight text-primary sm:text-4xl lg:text-5xl">
-            backend &amp; ai engineer
+            software &amp; ai developer
           </p>
         </Reveal>
       </div>
@@ -224,8 +233,9 @@ function Hero({ theme, toggle }: { theme: string; toggle: () => void }) {
       <Reveal delay={0.25}>
         <div className="mt-10 flex max-w-xl flex-col items-center gap-5 text-center">
           <p className="text-base font-medium text-muted-foreground sm:text-lg">
-            Hi, I'm <span className="font-bold text-foreground">Nemala Yash Raj</span> — building
-            Python REST APIs and LLM-powered applications, with hands-on RAG pipelines, tool-calling agents, and multi-agent workflows.
+            Hi, I'm <span className="font-bold text-foreground">Nemala Yash Raj</span> — delivering
+            client Salesforce applications (Apex, LWC) and Agentforce AI agent workflows, backed by
+            Python, RAG pipelines, and AWS.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <MagneticButton href={resumeUrl} download="Nemala_Yash_Raj_Resume.pdf" target="_blank">
@@ -255,15 +265,15 @@ function Hero({ theme, toggle }: { theme: string; toggle: () => void }) {
 /* ---------------- Marquee ---------------- */
 function Marquee() {
   const words = [
-    "Agentic RAG",
-    "LangChain & LangGraph",
+    "Salesforce & Apex",
+    "Agentforce & LWC",
+    "Einstein Bots",
     "Python & REST APIs",
-    "Agentforce",
-    "Docker & CI/CD",
-    "AWS Cloud",
-    "Multi-Agent Systems",
-    "PostgreSQL",
+    "Agentic RAG",
+    "Docker & AWS",
+    "React & Node.js",
     "Spring Boot",
+    "PostgreSQL & MongoDB",
   ];
   const row = [...words, ...words];
   return (
@@ -282,11 +292,11 @@ function Marquee() {
 /* ---------------- About ---------------- */
 function About() {
   const traits = [
-    "Curious learner",
-    "System Designer",
-    "Analytical thinker",
-    "End-to-End Ownership",
-    "Agile Collaborator",
+    "Problem Solving",
+    "Data Structures & Algorithms",
+    "Object-Oriented Design",
+    "Unit Testing & Debugging",
+    "Cross-functional Collaboration",
   ];
   const interests = [
     "Solving mathematics problems",
@@ -303,11 +313,17 @@ function About() {
           <div className="rounded-3xl border border-border bg-card p-8">
             <h3 className="font-display text-xl font-semibold">Professional Summary</h3>
             <p className="mt-4 text-muted-foreground">
-              Backend and AI engineer building Python REST APIs and LLM-powered applications, with hands-on RAG pipelines, tool-calling agents, and multi-agent workflows (LangChain, LangGraph, Agentforce). Experienced with PostgreSQL, Docker, and AWS, and published in CI/CD for ML. Comfortable owning features end to end, from design and testing to production debugging in Agile teams.
+              Computer Science graduate (2026) delivering client Salesforce applications and AI
+              agent workflows during a software development internship at a startup. Hands-on
+              experience with Apex, Lightning Web Components, REST API integrations, and Agentforce,
+              supported by projects in Python, retrieval-augmented generation, and AWS. Strong
+              foundation in data structures, algorithms, and object-oriented design, with a focus on
+              testing and maintainable code.
             </p>
             <h3 className="mt-8 font-display text-xl font-semibold">Career Goal</h3>
             <p className="mt-4 text-muted-foreground">
-              To engineer scalable backend services and autonomous agent architectures, leveraging cutting-edge LLMs and robust distributed systems to solve high-impact real-world problems.
+              To engineer scalable enterprise applications, REST API integrations, and autonomous AI
+              agent workflows with clean object-oriented design and thorough automated testing.
             </p>
           </div>
         </Reveal>
@@ -329,10 +345,7 @@ function About() {
             <h3 className="font-display text-xl font-semibold">Core Values &amp; Mindset</h3>
             <div className="mt-5 flex flex-wrap gap-2">
               {traits.map((t) => (
-                <span
-                  key={t}
-                  className="rounded-full glass border border-border px-4 py-2 text-sm"
-                >
+                <span key={t} className="rounded-full glass border border-border px-4 py-2 text-sm">
                   {t}
                 </span>
               ))}
@@ -388,10 +401,10 @@ function Education() {
           body="Strong grounding in Mathematics, Physics, and Chemistry."
         />
         <TimelineItem
-          period="2022 – 2026"
+          period="Graduated 2026"
           title="KL University"
           sub="B.Tech in Computer Science & Engineering — CGPA: 9.17 / 10"
-          body="Specialization in Artificial Intelligence, backend development, and scalable cloud computing architectures."
+          body="Computer Science graduate with specialization in AI, cloud architectures, data structures, algorithms, and full-stack software engineering."
           last
         />
       </div>
@@ -401,10 +414,12 @@ function Education() {
 
 function Experience() {
   const resp = [
-    "Built and debugged multi-step AI agent workflows (Agentforce) with tool calling, state management, and grounded external-system lookups to automate customer-facing processes in production.",
-    "Designed and shipped REST APIs and backend services (Apex classes, triggers, handlers) that connect agents to business data, with test-class coverage and root cause analysis of production defects.",
-    "Built Lightning Web Components on top of these services for internal tooling, owning features from requirements through testing and deployment.",
-    "Worked in an Agile/Scrum team with peer code reviews, translating requirements into technical solutions through rapid design-test-deploy cycles.",
+    "Delivered client functionality across 4 DMS areas: staff management, vehicle management, outlet management, and Outlet 360, using Apex and Lightning Web Components (LWC).",
+    "Developed an education client’s conversational agent using Salesforce Agentforce, Prompt Templates, and Einstein Bots to help students explore college placements, campuses, courses, fees, admission guidance, and eligibility requirements.",
+    "Refined Outlet 360 credit-exposure calculations to reflect partial payments and distinguish historical credit usage from outstanding balances; validated the changes with 27/27 passing tests.",
+    "Validated Staff Management and Delivery Fleet changes with 68/68 passing Apex tests and 92.02%–100% coverage across changed classes in Dev; resolved a deployment-package mismatch blocking Azure DevOps validation.",
+    "Implemented order-management logic with Apex classes, triggers, and trigger handlers; wrote unit tests and fixed defects related to Salesforce schema constraints.",
+    "Created REST API integrations and LWC interfaces for client applications and internal tools; built and debugged Agentforce subagents for multi-step conversations and external system lookups.",
   ];
   return (
     <section id="journey" className="mx-auto max-w-7xl px-6 py-28">
@@ -413,12 +428,16 @@ function Experience() {
         <div className="mt-12 grid gap-8 rounded-3xl border border-border bg-card p-8 md:grid-cols-2 md:p-12">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-primary">
-              Feb 2026 – Present • Bangalore, India
+              Feb 2026 – Present • On-site
             </p>
             <h3 className="mt-2 font-display text-3xl font-bold">Appstrail Technologies</h3>
-            <p className="mt-1 text-lg text-muted-foreground">Software Development Intern</p>
+            <p className="mt-1 text-lg text-muted-foreground">
+              Software Development Intern (Salesforce / Agentforce)
+            </p>
             <p className="mt-6 text-muted-foreground">
-              Engineering multi-step AI agent workflows and robust backend services that integrate enterprise data with autonomous intelligence, operating end-to-end within an Agile engineering team.
+              Delivering client Salesforce applications across Dealer Management System (DMS)
+              modules and building conversational AI agent workflows using Apex, Lightning Web
+              Components, Agentforce, Prompt Templates, Einstein Bots, and REST API integrations.
             </p>
           </div>
           <div className="md:border-l md:border-border md:pl-10">
@@ -445,40 +464,45 @@ function Experience() {
 /* ---------------- Skills ---------------- */
 function Skills() {
   const groups: [string, string[]][] = [
-    ["Languages", ["Python", "SQL", "Java", "JavaScript (Node.js)", "C", "Apex"]],
+    ["Languages & Databases", ["Python", "Java", "Apex", "C", "HTML/CSS", "PostgreSQL", "MongoDB"]],
     [
-      "Backend & APIs",
+      "Salesforce & Agentic AI",
       [
-        "REST API Design",
-        "Flask",
-        "Django",
-        "Spring Boot",
-        "Event-Driven Design",
-        "Unit & Integration Testing",
-      ],
-    ],
-    [
-      "LLM & AI Systems",
-      [
-        "LLM APIs",
-        "Prompt Engineering",
-        "Tool Calling",
-        "RAG",
-        "AI Agents",
-        "LangChain",
-        "LangGraph",
-        "Multi-Agent Orchestration",
+        "Salesforce",
+        "Lightning Web Components (LWC)",
         "Agentforce",
+        "Einstein Bots",
+        "Prompt Templates",
+        "RAG",
       ],
     ],
-    ["Databases", ["PostgreSQL", "MongoDB", "Schema Design"]],
     [
-      "Cloud & DevOps",
-      ["AWS (Kinesis, Lambda, S3)", "Docker", "CI/CD Pipelines", "Git/GitHub"],
+      "Technologies & Frameworks",
+      ["React", "Node.js", "Flask", "Django", "Spring Boot", "REST APIs"],
     ],
     [
-      "Frontend & Practices",
-      ["React", "HTML/CSS", "Agile/Scrum", "Peer Code Review", "Root Cause Analysis"],
+      "Developer Tools & AWS",
+      ["Git/GitHub", "VS Code", "Postman", "Docker", "AWS S3", "AWS Lambda", "AWS Kinesis"],
+    ],
+    [
+      "Core Engineering Skills",
+      [
+        "Problem Solving",
+        "Data Structures & Algorithms",
+        "Object-Oriented Design",
+        "Unit Testing",
+        "Debugging",
+      ],
+    ],
+    [
+      "Practices & Collaboration",
+      [
+        "Cross-functional Collaboration",
+        "Communication",
+        "Azure DevOps Validation",
+        "Apex Test Coverage",
+        "Agile Delivery",
+      ],
     ],
   ];
   return (
@@ -515,21 +539,21 @@ function Projects() {
   const projects = [
     {
       title: "Agentic RAG Pipeline for Document Q&A",
-      subtitle: "Python, LangChain, LangGraph, LLM APIs",
-      desc: "Built a multi-agent RAG system with embeddings-based retrieval, reranking, and tool-calling agents that synthesize source-grounded answers over large document corpora.",
-      tags: ["Python", "LangChain", "LangGraph", "LLM APIs", "RAG", "Multi-Agent"],
+      subtitle: "LLM Tool Use, Retrieval",
+      desc: "Built a multi-agent document question-answering pipeline with tool-calling agents for retrieval, reranking, and response synthesis grounded in retrieved context.",
+      tags: ["Python", "LLM Tool Use", "Retrieval", "Reranking", "RAG", "Multi-Agent"],
+    },
+    {
+      title: "Real-Time Stream Analytics on AWS",
+      subtitle: "Kinesis, Lambda, S3",
+      desc: "Built an event-driven pipeline for real-time data ingestion and processing, with analytics dashboards to visualize streaming insights.",
+      tags: ["AWS Kinesis", "AWS Lambda", "AWS S3", "Event-Driven", "Real-Time Analytics"],
     },
     {
       title: "Cloud-Based CI/CD Pipeline for ML in Healthcare",
       subtitle: "AWS, Docker, CI/CD, MLOps – Published Research",
-      desc: "Designed and evaluated an MLOps pipeline automating build, test, versioning, and deployment of a breast-cancer prediction model, covering the full model lifecycle from training to release.",
+      desc: "Designed and evaluated an automated MLOps pipeline for breast cancer prediction covering build, test, versioning, Docker containerization, and cloud deployment.",
       tags: ["AWS", "Docker", "CI/CD", "MLOps", "Healthcare AI", "Published Research"],
-    },
-    {
-      title: "Real-Time Stream Analytics on AWS",
-      subtitle: "AWS Kinesis, Lambda, S3, Python",
-      desc: "Designed a scalable, fault-tolerant event-driven pipeline for real-time data ingestion and processing, delivering insights through analytics dashboards.",
-      tags: ["AWS Kinesis", "AWS Lambda", "AWS S3", "Python", "Event-Driven", "Real-Time"],
     },
   ];
   return (
@@ -543,9 +567,7 @@ function Projects() {
               className="group flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-card"
             >
               <div className="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-primary/25 via-accent/10 to-transparent p-6 flex flex-col justify-between">
-                <span className="font-display text-4xl font-bold text-foreground/20">
-                  0{i + 1}
-                </span>
+                <span className="font-display text-4xl font-bold text-foreground/20">0{i + 1}</span>
                 <span className="text-xs font-semibold uppercase tracking-wider text-primary">
                   {p.subtitle}
                 </span>
@@ -578,7 +600,8 @@ function Projects() {
 function Publications() {
   const pubs = [
     {
-      title: "A Cloud-Based CI/CD Pipeline for Machine Learning in Healthcare: Breast Cancer Prediction",
+      title:
+        "A Cloud-Based CI/CD Pipeline for Machine Learning in Healthcare: Breast Cancer Prediction",
       desc: "Published research detailing an automated MLOps pipeline covering model training, testing, artifact versioning, containerization with Docker, and cloud-based automated deployment on AWS.",
       badge: "Published Research",
     },
@@ -602,12 +625,8 @@ function Publications() {
                 <span className="inline-block rounded-full bg-primary/15 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
                   {pub.badge}
                 </span>
-                <h3 className="mt-4 font-display text-xl font-bold leading-snug">
-                  {pub.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {pub.desc}
-                </p>
+                <h3 className="mt-4 font-display text-xl font-bold leading-snug">{pub.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{pub.desc}</p>
               </div>
             </motion.div>
           </Reveal>
@@ -625,11 +644,6 @@ const CERTIFICATIONS: [string, string, string][] = [
     "https://www.salesforce.com/trailblazer/cv0z3g20afdml4l3qw",
   ],
   [
-    "5-Day AI Agents: Intensive Vibe Coding",
-    "Kaggle",
-    "https://www.kaggle.com/certification/badges/yashrajnemala/108",
-  ],
-  [
     "Red Hat Certified Enterprise Application Developer",
     "Red Hat",
     "https://www.credly.com/badges/e995faa2-4a89-4d28-9ce6-2c6a152db90d/public_url",
@@ -638,6 +652,11 @@ const CERTIFICATIONS: [string, string, string][] = [
     "Aviatrix Certified Engineer — Multicloud Network Associate",
     "Aviatrix",
     "https://www.credly.com/badges/c2759b99-09d5-4417-8a06-66e26a92ce34/public_url",
+  ],
+  [
+    "5-Day AI Agents: Intensive Vibe Coding",
+    "Kaggle",
+    "https://www.kaggle.com/certification/badges/yashrajnemala/108",
   ],
   [
     "Automation Anywhere Certified Essentials RPA Professional",
@@ -690,12 +709,30 @@ function Certifications() {
 /* ---------------- Services ---------------- */
 function Services() {
   const services = [
-    ["Python & REST APIs", "Robust, scalable backend APIs built with Flask, Django & FastAPI."],
-    ["Agentic AI & Multi-Agent Workflows", "Stateful, tool-calling agents engineered with LangGraph & LangChain."],
-    ["Enterprise Agentforce Solutions", "Autonomous agents securely integrated with enterprise data and Salesforce CRM."],
-    ["RAG Systems", "Retrieval-augmented generation pipelines over complex enterprise document corpora."],
-    ["Cloud & MLOps Pipelines", "CI/CD automation, Docker containerization, and AWS serverless deployment."],
-    ["Database Architecture", "Relational and NoSQL schema design optimized with PostgreSQL and MongoDB."],
+    [
+      "Salesforce & Apex Development",
+      "Custom DMS modules, Apex classes, triggers, trigger handlers, and Lightning Web Components.",
+    ],
+    [
+      "Agentforce & Conversational AI",
+      "Multi-step Agentforce subagents, Prompt Templates, and Einstein Bots with external lookups.",
+    ],
+    [
+      "Python & REST APIs",
+      "Robust backend APIs and external system integrations using Python, Flask, Django, and Spring Boot.",
+    ],
+    [
+      "Agentic RAG Systems",
+      "Multi-agent retrieval, reranking, and grounded response synthesis over document corpora.",
+    ],
+    [
+      "AWS & Cloud Pipelines",
+      "Event-driven stream analytics and CI/CD pipelines with AWS Kinesis, Lambda, S3, and Docker.",
+    ],
+    [
+      "Database & Testing",
+      "PostgreSQL & MongoDB schema design backed by high-coverage unit testing and debugging.",
+    ],
   ];
   return (
     <section id="services" className="mx-auto max-w-7xl px-6 py-28">
@@ -722,12 +759,12 @@ function Services() {
 /* ---------------- Learning ---------------- */
 function Learning() {
   const items = [
-    "Multi-Agent Orchestration & LangGraph",
-    "Production-Grade Agentic RAG Systems",
-    "Enterprise Agentforce & Apex Microservices",
-    "Scalable Stream Processing with AWS Kinesis",
-    "Distributed System Reliability & MLOps",
-    "Advanced Prompting & Structured Tool Calling",
+    "Salesforce Agentforce & Einstein Bots",
+    "Apex Architecture & Lightning Web Components",
+    "Agentic RAG & Tool-Calling Agents",
+    "Real-Time Analytics with AWS Kinesis & Lambda",
+    "Data Structures, Algorithms & OOD",
+    "Automated Testing & CI/CD Validation",
   ];
   return (
     <section className="mx-auto max-w-7xl px-6 py-28">
@@ -757,7 +794,8 @@ function ResumeCTA() {
           <div className="absolute left-1/2 top-0 h-40 w-40 -translate-x-1/2 rounded-full bg-primary/30 blur-3xl" />
           <h2 className="font-display text-4xl font-bold sm:text-5xl">Get my resume</h2>
           <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-            Explore my latest experience in Backend &amp; AI Engineering, Agentic RAG pipelines, and full-stack systems.
+            Explore my latest experience in Salesforce, Agentforce, Apex/LWC, Agentic RAG pipelines,
+            and AWS cloud systems.
           </p>
           <div className="mt-8 flex justify-center">
             <MagneticButton href={resumeUrl} download="Nemala_Yash_Raj_Resume.pdf" target="_blank">
@@ -787,10 +825,7 @@ function Contact() {
         <Reveal>
           <div className="space-y-4">
             {info.map(([label, value, href]) => (
-              <div
-                key={label}
-                className="rounded-2xl border border-border bg-card p-6"
-              >
+              <div key={label} className="rounded-2xl border border-border bg-card p-6">
                 <p className="text-xs font-semibold uppercase tracking-widest text-primary">
                   {label}
                 </p>
@@ -844,9 +879,7 @@ function Contact() {
                 setSent(true);
                 form.reset();
               } catch (err) {
-                setError(
-                  err instanceof Error ? err.message : "Something went wrong.",
-                );
+                setError(err instanceof Error ? err.message : "Something went wrong.");
               } finally {
                 setSending(false);
               }
@@ -874,15 +907,9 @@ function Contact() {
                 placeholder="Your message"
                 className="resize-none rounded-xl border border-border bg-background px-4 py-3 outline-none focus:border-primary"
               />
-              {error && (
-                <p className="text-sm text-destructive">{error}</p>
-              )}
+              {error && <p className="text-sm text-destructive">{error}</p>}
               <MagneticButton>
-                {sending
-                  ? "Sending…"
-                  : sent
-                    ? "Message sent ✓"
-                    : "Send message →"}
+                {sending ? "Sending…" : sent ? "Message sent ✓" : "Send message →"}
               </MagneticButton>
             </div>
           </form>
