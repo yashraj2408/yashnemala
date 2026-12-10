@@ -11,6 +11,7 @@ import {
 } from "@/components/portfolio-ui";
 import { ChatWidget } from "@/components/chat-widget";
 import { CursorMascot } from "@/components/cursor-mascot";
+import { SocialActivity } from "@/components/social-activity";
 import resumeUrl from "@/assets/Nemala_Yash_Raj_Resume.pdf?url";
 
 export const Route = createFileRoute("/")({
@@ -86,6 +87,7 @@ const NAV = [
   ["Experience", "#journey"],
   ["Skills", "#skills"],
   ["Projects", "#projects"],
+  ["Activity", "#activity"],
   ["Publications", "#publications"],
   ["Certs", "#certifications"],
   ["Contact", "#contact"],
@@ -111,6 +113,7 @@ function Portfolio() {
       <Experience />
       <Skills />
       <Projects />
+      <SocialActivity theme={theme} />
       <Publications />
       <Certifications />
       <Services />
