@@ -11,6 +11,7 @@ import {
 } from "@/components/portfolio-ui";
 import { CursorMascot } from "@/components/cursor-mascot";
 import { SocialActivity } from "@/components/social-activity";
+import { SOCIALS, SocialLogo } from "@/components/social-links";
 import resumeUrl from "@/assets/Nemala_Yash_Raj_Resume.pdf?url";
 
 export const Route = createFileRoute("/")({
@@ -93,16 +94,6 @@ const NAV = [
   ["Publications", "#publications"],
   ["Certs", "#certifications"],
   ["Contact", "#contact"],
-];
-
-const SOCIALS = [
-  ["LinkedIn", "https://www.linkedin.com/in/yash-nemala-8bbb2028a/"],
-  ["GitHub", "https://github.com/yashraj2408"],
-  ["X", "https://x.com/home"],
-  ["Instagram", "https://www.instagram.com/yash_nemala/"],
-  ["VSCO", "https://vsco.co/laddu24/gallery"],
-  ["Letterboxd", "https://letterboxd.com/_yash_raj_/"],
-  ["Linktree", "https://linktr.ee/yr2408"],
 ];
 
 function Portfolio() {
@@ -870,15 +861,17 @@ function Contact() {
               </div>
             ))}
             <div className="flex flex-wrap gap-3 pt-2">
-              {SOCIALS.map(([label, href]) => (
+              {SOCIALS.map((social) => (
                 <a
-                  key={label}
-                  href={href}
+                  key={social.id}
+                  href={social.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="rounded-full glass border border-border px-5 py-2.5 text-sm transition-colors hover:border-primary/50"
+                  aria-label={social.label}
+                  className="inline-flex items-center gap-2.5 rounded-full glass border border-border px-4 py-2.5 text-sm font-medium transition-all hover:-translate-y-0.5 hover:border-primary/50"
                 >
-                  {label}
+                  <SocialLogo id={social.id} className="h-4 w-4 shrink-0" />
+                  <span>{social.label}</span>
                 </a>
               ))}
             </div>
@@ -971,16 +964,18 @@ function Footer({ theme, toggle }: { theme: string; toggle: () => void }) {
               </a>
             ))}
           </nav>
-          <div className="flex flex-wrap items-center gap-4">
-            {SOCIALS.map(([label, href]) => (
+          <div className="flex flex-wrap items-center gap-3">
+            {SOCIALS.map((social) => (
               <a
-                key={label}
-                href={href}
+                key={social.id}
+                href={social.href}
                 target="_blank"
                 rel="noreferrer"
-                className="text-sm text-muted-foreground hover:text-primary"
+                title={social.label}
+                aria-label={social.label}
+                className="grid h-11 w-11 place-items-center rounded-full border border-border bg-card transition-all hover:-translate-y-0.5 hover:border-primary/60 hover:bg-muted"
               >
-                {label}
+                <SocialLogo id={social.id} className="h-5 w-5" />
               </a>
             ))}
             <ThemeToggle theme={theme} toggle={toggle} />
