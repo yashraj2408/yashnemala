@@ -555,6 +555,7 @@ function Projects() {
       subtitle: "AWS, Docker, CI/CD, MLOps – Published Research",
       desc: "Designed and evaluated an automated MLOps pipeline for breast cancer prediction covering build, test, versioning, Docker containerization, and cloud deployment.",
       tags: ["AWS", "Docker", "CI/CD", "MLOps", "Healthcare AI", "Published Research"],
+      url: "https://www.researchgate.net/publication/391507858_A_Cloud-Based_CICD_Pipeline_for_Machine_Learning_in_Healthcare_Breast_Cancer_Prediction",
     },
   ];
   return (
@@ -588,6 +589,16 @@ function Projects() {
                     </span>
                   ))}
                 </div>
+                {"url" in p && p.url && (
+                  <a
+                    href={p.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-primary hover:underline"
+                  >
+                    Read Paper on ResearchGate ↗
+                  </a>
+                )}
               </div>
             </motion.div>
           </Reveal>
@@ -605,11 +616,13 @@ function Publications() {
         "A Cloud-Based CI/CD Pipeline for Machine Learning in Healthcare: Breast Cancer Prediction",
       desc: "Published research detailing an automated MLOps pipeline covering model training, testing, artifact versioning, containerization with Docker, and cloud-based automated deployment on AWS.",
       badge: "Published Research",
+      url: "https://www.researchgate.net/publication/391507858_A_Cloud-Based_CICD_Pipeline_for_Machine_Learning_in_Healthcare_Breast_Cancer_Prediction",
     },
     {
       title: "Safe Ride AI Helmet System",
       desc: "Intelligent real-time computer vision safety system detecting helmet compliance and violations, integrating deep learning models with event-driven alerting.",
       badge: "AI & Computer Vision",
+      url: "https://www.researchgate.net/publication/404805016_Safe_Ride_AI_Helmet_System",
     },
   ];
   return (
@@ -618,7 +631,10 @@ function Publications() {
       <div className="mt-12 grid gap-6 md:grid-cols-2">
         {pubs.map((pub, i) => (
           <Reveal key={pub.title} delay={i * 0.1}>
-            <motion.div
+            <motion.a
+              href={pub.url}
+              target="_blank"
+              rel="noreferrer"
               whileHover={{ y: -6 }}
               className="flex h-full flex-col justify-between rounded-3xl border border-border bg-card p-8 transition-shadow hover:glow"
             >
@@ -629,7 +645,15 @@ function Publications() {
                 <h3 className="mt-4 font-display text-xl font-bold leading-snug">{pub.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{pub.desc}</p>
               </div>
-            </motion.div>
+              <div className="mt-6 flex items-center justify-between border-t border-border/50 pt-4">
+                <span className="text-xs font-medium text-muted-foreground underline decoration-border underline-offset-4">
+                  Read on ResearchGate
+                </span>
+                <span aria-hidden className="text-base text-muted-foreground">
+                  ↗
+                </span>
+              </div>
+            </motion.a>
           </Reveal>
         ))}
       </div>
