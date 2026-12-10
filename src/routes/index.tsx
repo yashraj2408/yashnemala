@@ -71,6 +71,9 @@ export const Route = createFileRoute("/")({
           sameAs: [
             "https://www.linkedin.com/in/yash-nemala-8bbb2028a/",
             "https://github.com/yashraj2408",
+            "https://vsco.co/laddu24/gallery",
+            "https://letterboxd.com/_yash_raj_/",
+            "https://linktr.ee/yr2408",
           ],
         }),
       },
@@ -97,6 +100,9 @@ const SOCIALS = [
   ["GitHub", "https://github.com/yashraj2408"],
   ["X", "https://x.com/home"],
   ["Instagram", "https://www.instagram.com/yash_nemala/"],
+  ["VSCO", "https://vsco.co/laddu24/gallery"],
+  ["Letterboxd", "https://letterboxd.com/_yash_raj_/"],
+  ["Linktree", "https://linktr.ee/yr2408"],
 ];
 
 function Portfolio() {
@@ -965,7 +971,7 @@ function Footer({ theme, toggle }: { theme: string; toggle: () => void }) {
               </a>
             ))}
           </nav>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
             {SOCIALS.map(([label, href]) => (
               <a
                 key={label}
