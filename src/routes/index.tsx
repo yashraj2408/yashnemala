@@ -9,7 +9,6 @@ import {
   SectionHeading,
   useTheme,
 } from "@/components/portfolio-ui";
-import { ChatWidget } from "@/components/chat-widget";
 import { CursorMascot } from "@/components/cursor-mascot";
 import { SocialActivity } from "@/components/social-activity";
 import resumeUrl from "@/assets/Nemala_Yash_Raj_Resume.pdf?url";
@@ -121,7 +120,6 @@ function Portfolio() {
       <ResumeCTA />
       <Contact />
       <Footer theme={theme} toggle={toggle} />
-      <ChatWidget />
       <CursorMascot />
     </div>
   );

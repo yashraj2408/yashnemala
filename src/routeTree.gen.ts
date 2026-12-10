@@ -13,7 +13,6 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as LithosRouteImport } from './routes/lithos'
 import { Route as MindloopRouteImport } from './routes/mindloop'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as ApiContactRouteImport } from './routes/api/contact'
 
 const IndexRoute = IndexRouteImport.update({
@@ -36,11 +35,6 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiChatRoute = ApiChatRouteImport.update({
-  id: '/api/chat',
-  path: '/api/chat',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ApiContactRoute = ApiContactRouteImport.update({
   id: '/api/contact',
   path: '/api/contact',
@@ -52,7 +46,6 @@ export interface FileRoutesByFullPath {
   '/lithos': typeof LithosRoute
   '/mindloop': typeof MindloopRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/api/chat': typeof ApiChatRoute
   '/api/contact': typeof ApiContactRoute
 }
 export interface FileRoutesByTo {
@@ -60,7 +53,6 @@ export interface FileRoutesByTo {
   '/lithos': typeof LithosRoute
   '/mindloop': typeof MindloopRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/api/chat': typeof ApiChatRoute
   '/api/contact': typeof ApiContactRoute
 }
 export interface FileRoutesById {
@@ -69,34 +61,15 @@ export interface FileRoutesById {
   '/lithos': typeof LithosRoute
   '/mindloop': typeof MindloopRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
-  '/api/chat': typeof ApiChatRoute
   '/api/contact': typeof ApiContactRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths:
-    | '/'
-    | '/lithos'
-    | '/mindloop'
-    | '/sitemap.xml'
-    | '/api/chat'
-    | '/api/contact'
+  fullPaths: '/' | '/lithos' | '/mindloop' | '/sitemap.xml' | '/api/contact'
   fileRoutesByTo: FileRoutesByTo
-  to:
-    | '/'
-    | '/lithos'
-    | '/mindloop'
-    | '/sitemap.xml'
-    | '/api/chat'
-    | '/api/contact'
+  to: '/' | '/lithos' | '/mindloop' | '/sitemap.xml' | '/api/contact'
   id:
-    | '__root__'
-    | '/'
-    | '/lithos'
-    | '/mindloop'
-    | '/sitemap.xml'
-    | '/api/chat'
-    | '/api/contact'
+    '__root__' | '/' | '/lithos' | '/mindloop' | '/sitemap.xml' | '/api/contact'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -104,7 +77,6 @@ export interface RootRouteChildren {
   LithosRoute: typeof LithosRoute
   MindloopRoute: typeof MindloopRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
-  ApiChatRoute: typeof ApiChatRoute
   ApiContactRoute: typeof ApiContactRoute
 }
 
@@ -138,13 +110,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/chat': {
-      id: '/api/chat'
-      path: '/api/chat'
-      fullPath: '/api/chat'
-      preLoaderRoute: typeof ApiChatRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/api/contact': {
       id: '/api/contact'
       path: '/api/contact'
@@ -160,7 +125,6 @@ const rootRouteChildren: RootRouteChildren = {
   LithosRoute: LithosRoute,
   MindloopRoute: MindloopRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
-  ApiChatRoute: ApiChatRoute,
   ApiContactRoute: ApiContactRoute,
 }
 export const routeTree = rootRouteImport
